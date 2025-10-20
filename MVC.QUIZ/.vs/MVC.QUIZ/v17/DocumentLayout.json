@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MVC.QUIZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC3D487-84D7-438C-9E9D-971E5349B148}|MVC.QUIZ\\MVC.QUIZ.csproj|d:\\mvc.quiz\\mvc.quiz\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC3D487-84D7-438C-9E9D-971E5349B148}|MVC.QUIZ\\MVC.QUIZ.csproj|solutionrelative:mvc.quiz\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|d:\\mvc.quiz\\q.bll\\service\\productservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|solutionrelative:q.bll\\service\\productservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC3D487-84D7-438C-9E9D-971E5349B148}|MVC.QUIZ\\MVC.QUIZ.csproj|d:\\mvc.quiz\\mvc.quiz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC3D487-84D7-438C-9E9D-971E5349B148}|MVC.QUIZ\\MVC.QUIZ.csproj|solutionrelative:mvc.quiz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|d:\\mvc.quiz\\q.bll\\service\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|solutionrelative:q.bll\\service\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|d:\\mvc.quiz\\q.bll\\q.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A8B62F57-A5ED-45AB-BB9D-E9703CF6EFA0}|Q.BLL\\Q.BLL.csproj|solutionrelative:q.bll\\q.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\MVC.QUIZ\\MVC.QUIZ\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVC.QUIZ\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\MVC.QUIZ\\MVC.QUIZ\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVC.QUIZ\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:00:24.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService .cs",
+              "DocumentMoniker": "D:\\MVC.QUIZ\\Q.BLL\\Service\\ProductService .cs",
+              "RelativeDocumentMoniker": "Q.BLL\\Service\\ProductService .cs",
+              "ToolTip": "D:\\MVC.QUIZ\\Q.BLL\\Service\\ProductService .cs",
+              "RelativeToolTip": "Q.BLL\\Service\\ProductService .cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:52:15.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MVC.QUIZ\\MVC.QUIZ\\Program.cs",
+              "RelativeDocumentMoniker": "MVC.QUIZ\\Program.cs",
+              "ToolTip": "D:\\MVC.QUIZ\\MVC.QUIZ\\Program.cs",
+              "RelativeToolTip": "MVC.QUIZ\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:56:20.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\MVC.QUIZ\\Q.BLL\\Service\\IProductService.cs",
+              "RelativeDocumentMoniker": "Q.BLL\\Service\\IProductService.cs",
+              "ToolTip": "D:\\MVC.QUIZ\\Q.BLL\\Service\\IProductService.cs",
+              "RelativeToolTip": "Q.BLL\\Service\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:52:56.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Q.BLL",
+              "DocumentMoniker": "D:\\MVC.QUIZ\\Q.BLL\\Q.BLL.csproj",
+              "RelativeDocumentMoniker": "Q.BLL\\Q.BLL.csproj",
+              "ToolTip": "D:\\MVC.QUIZ\\Q.BLL\\Q.BLL.csproj",
+              "RelativeToolTip": "Q.BLL\\Q.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T18:50:26.65Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+D:\MVC.QUIZ\Q.DAL\bin\Debug\net8.0\Q.DAL.deps.json
+D:\MVC.QUIZ\Q.DAL\bin\Debug\net8.0\Q.DAL.runtimeconfig.json
+D:\MVC.QUIZ\Q.DAL\bin\Debug\net8.0\Q.DAL.dll
+D:\MVC.QUIZ\Q.DAL\bin\Debug\net8.0\Q.DAL.pdb
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.csproj.AssemblyReference.cache
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.AssemblyInfoInputs.cache
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.AssemblyInfo.cs
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.csproj.CoreCompileInputs.cache
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.dll
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\refint\Q.DAL.dll
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.pdb
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\Q.DAL.genruntimeconfig.cache
+D:\MVC.QUIZ\Q.DAL\obj\Debug\net8.0\ref\Q.DAL.dll

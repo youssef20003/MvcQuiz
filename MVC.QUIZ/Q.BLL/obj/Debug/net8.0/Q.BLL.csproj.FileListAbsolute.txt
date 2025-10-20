@@ -1,0 +1,15 @@
+D:\MVC.QUIZ\Q.BLL\bin\Debug\net8.0\Q.BLL.deps.json
+D:\MVC.QUIZ\Q.BLL\bin\Debug\net8.0\Q.BLL.dll
+D:\MVC.QUIZ\Q.BLL\bin\Debug\net8.0\Q.BLL.pdb
+D:\MVC.QUIZ\Q.BLL\bin\Debug\net8.0\Q.DAL.dll
+D:\MVC.QUIZ\Q.BLL\bin\Debug\net8.0\Q.DAL.pdb
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.csproj.AssemblyReference.cache
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.AssemblyInfoInputs.cache
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.AssemblyInfo.cs
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.csproj.CoreCompileInputs.cache
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.csproj.Up2Date
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.dll
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\refint\Q.BLL.dll
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\Q.BLL.pdb
+D:\MVC.QUIZ\Q.BLL\obj\Debug\net8.0\ref\Q.BLL.dll
